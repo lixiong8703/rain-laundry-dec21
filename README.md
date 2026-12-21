@@ -9,7 +9,7 @@ clothesline lets go of its first fat raindrops the second the last sock
 is pinned, while the sun still shines on the other half of the yard.
 The owner, spare clothespin still in his raised hand, stares up at a
 sky that clearly waited for him to finish. One white shirt is already
-spotted with wet marks; the empty basket lies tipped over at his feet.
+spotted with wet marks; the empty basket sits at his feet, one sock escaped onto the grass.
 
 ## Run
 

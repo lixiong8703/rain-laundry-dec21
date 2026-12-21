@@ -3,8 +3,8 @@
 Left half still sunny, right half under a single dark cloud parked
 exactly over the clothesline. The owner has just pinned the last sock,
 clothespin still in hand, staring up at the first fat drops. One white
-shirt already carries three dark wet spots; the empty basket lies
-tipped over at his feet. No text anywhere.
+shirt already carries three dark wet spots; the empty basket sits
+at his feet, one sock escaped onto the grass. No text anywhere.
 """
 import math
 
@@ -78,9 +78,8 @@ def clothesline(c):
     # poles
     c.line(70, 392, 70, 880, 16, (122, 84, 52))
     c.line(954, 392, 954, 880, 16, (122, 84, 52))
-    c.line(70, 392, 954, 392, 6, INK)
-    for x in range(70, 955, 22):
-        c.circle(x, line_y(x), 4, INK)
+    for x in range(70, 955, 14):
+        c.circle(x, line_y(x), 5, INK)
 
 
 def pin(c, x, y, color=(232, 84, 84)):
@@ -152,11 +151,11 @@ def rain(c):
         c.drop(cx, cy, s, RAIN, INK)
     # splash crowns where drops hit the white shirt and the grass
     for cx, cy in [(494, 452), (550, 518), (700, 640), (868, 470)]:
-        for dx, dy in [(-26, -14), (0, -24), (26, -14)]:
-            c.line(cx, cy, cx + dx, cy + dy, 7, RAIN)
+        for dx, dy in [(-24, -10), (-8, -20), (10, -20), (24, -8)]:
+            c.circle(cx + dx, cy + dy, 6, RAIN)
+    # no puddles yet: this is the first second, the grass is only just wet
     for cx, cy in [(610, 905), (790, 925), (920, 900)]:
-        c.ellipse(cx, cy, 44, 12, (120, 190, 235))
-        c.ellipse(cx, cy, 26, 8, (168, 216, 248))
+        c.ellipse(cx, cy, 30, 8, (84, 158, 86))
 
 
 def owner(c):
@@ -206,7 +205,7 @@ def owner(c):
 
 
 def basket(c):
-    # empty laundry basket tipped over at his feet: job done, too late
+    # empty laundry basket at his feet: job done, too late
     pts = [(470, 872), (610, 872), (588, 962), (492, 962)]
     c.outlined_poly(pts, (196, 140, 84), INK, 7)
     for x in range(496, 600, 26):
